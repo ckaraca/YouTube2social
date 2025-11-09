@@ -1,0 +1,73 @@
+{
+  "videos": [
+    {
+      "id": "vid_001",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "title": "Rick Astley - Never Gonna Give You Up (Official Music Video)",
+      "transcript": "We're no strangers to love. You know the rules and so do I. A full commitment's what I'm thinking of. You wouldn't get this from any other guy. I just wanna tell you how I'm feeling. Gotta make you understand. Never gonna give you up, never gonna let you down. Never gonna run around and desert you. Never gonna make you cry, never gonna say goodbye. Never gonna tell a lie and hurt you.",
+      "duration": 213,
+      "processedAt": "2024-01-01T10:00:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_001",
+      "videoId": "vid_001",
+      "platform": "TWITTER",
+      "content": "🎵 Classic 80s hit that never gets old! Rick Astley's \"Never Gonna Give You Up\" - the ultimate feel-good anthem that defined a generation. What's your favorite 80s song? #80sMusic #RickAstley #NeverGonnaGiveYouUp #ClassicHits #MusicMonday",
+      "tone": "CASUAL",
+      "status": "PUBLISHED",
+      "scheduledFor": null,
+      "publishedAt": "2024-01-01T12:00:00Z"
+    },
+    {
+      "id": "post_002",
+      "videoId": "vid_001",
+      "platform": "LINKEDIN",
+      "content": "The power of consistency in music and business. Rick Astley's \"Never Gonna Give You Up\" has remained relevant for decades, demonstrating how authentic content and genuine connection create lasting impact. This 80s classic teaches us valuable lessons about brand consistency and emotional engagement that apply to modern business strategies.\n\nKey takeaways:\n• Authenticity creates lasting connections\n• Consistent messaging builds trust\n• Emotional content drives engagement\n• Timeless quality transcends trends\n\n#BusinessStrategy #BrandConsistency #MusicIndustry #Leadership #ContentMarketing",
+      "tone": "PROFESSIONAL",
+      "status": "SCHEDULED",
+      "scheduledFor": "2024-01-01T14:00:00Z",
+      "publishedAt": null
+    },
+    {
+      "id": "post_003",
+      "videoId": "vid_001",
+      "platform": "INSTAGRAM",
+      "content": "✨ Throwback to one of the most iconic songs ever! 🎶\n\n\"Never gonna give you up, never gonna let you down...\" 🕺\n\nThis song has been bringing joy to people for decades! The dance moves, the voice, the energy - everything about this performance is pure gold. 🌟\n\nDrop your favorite 80s song in the comments! 👇\n\n#RickAstley #NeverGonnaGiveYouUp #80sVibes #ClassicHits #ThrowbackThursday #MusicLovers #DanceMusic #RetroVibes #IconicSongs #FeelGoodMusic",
+      "tone": "INSPIRATIONAL",
+      "status": "DRAFT",
+      "scheduledFor": null,
+      "publishedAt": null
+    }
+  ],
+  "socialAccounts": [
+    {
+      "id": "acc_001",
+      "userId": "user_001",
+      "platform": "TWITTER",
+      "username": "@example_user",
+      "accessToken": "encrypted_token_123",
+      "refreshToken": "encrypted_refresh_123",
+      "expiresAt": "2024-12-31T23:59:59Z"
+    },
+    {
+      "id": "acc_002",
+      "userId": "user_001",
+      "platform": "LINKEDIN",
+      "username": "Example User",
+      "accessToken": "encrypted_token_456",
+      "refreshToken": "encrypted_refresh_456",
+      "expiresAt": "2024-12-31T23:59:59Z"
+    },
+    {
+      "id": "acc_003",
+      "userId": "user_001",
+      "platform": "INSTAGRAM",
+      "username": "example_user",
+      "accessToken": "encrypted_token_789",
+      "refreshToken": "encrypted_refresh_789",
+      "expiresAt": "2024-12-31T23:59:59Z"
+    }
+  ]
+}

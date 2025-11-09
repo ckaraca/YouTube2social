@@ -1,0 +1,32 @@
+[
+  {
+    "id": "post-001",
+    "platform": "TWITTER",
+    "content": "🚀 Just learned some amazing insights from this YouTube video! The future of AI is incredibly exciting. Here are the key takeaways that blew my mind:\n\n1️⃣ AI is evolving faster than ever\n2️⃣ New applications emerging daily\n3️⃣ The possibilities are endless\n\nWhat are your thoughts on AI development? 🤔\n\n#AI #Technology #Innovation #Future",
+    "tone": "CASUAL",
+    "status": "PUBLISHED",
+    "videoTitle": "The Future of AI: Trends and Predictions",
+    "scheduledFor": "2024-01-15T10:00:00Z",
+    "createdAt": "2024-01-14T15:30:00Z"
+  },
+  {
+    "id": "post-002",
+    "platform": "LINKEDIN",
+    "content": "As we navigate the rapidly evolving landscape of artificial intelligence, several key trends are emerging that will shape our professional future:\n\n🔍 Key Insights from Recent Industry Analysis:\n\n• AI adoption is accelerating across all sectors\n• New job categories are emerging while others evolve\n• Ethical AI development is becoming paramount\n• Human-AI collaboration is the new normal\n\n💡 Strategic Implications:\nOrganizations must adapt their strategies to leverage AI capabilities while maintaining human-centric values. The companies that successfully balance automation with human insight will lead the next wave of innovation.\n\n🎯 Action Items:\n✅ Invest in AI literacy for your team\n✅ Develop ethical AI guidelines\n✅ Explore AI-powered business opportunities\n✅ Foster human-AI collaboration skills\n\nThe future belongs to those who can effectively integrate AI into their workflows while preserving the human elements that drive innovation and creativity.\n\n#ArtificialIntelligence #BusinessStrategy #Innovation #Leadership #Technology",
+    "tone": "PROFESSIONAL",
+    "status": "SCHEDULED",
+    "videoTitle": "AI Strategy for Business Leaders",
+    "scheduledFor": "2024-01-16T14:00:00Z",
+    "createdAt": "2024-01-14T16:45:00Z"
+  },
+  {
+    "id": "post-003",
+    "platform": "INSTAGRAM",
+    "content": "✨ Transform your learning journey with these powerful insights! ✨\n\nJust discovered some game-changing concepts that I had to share with you all:\n\n🌟 The power of continuous learning\n🌟 How to leverage AI for personal growth\n🌟 Building sustainable habits for success\n🌟 The importance of community in learning\n\nRemember: Growth happens outside your comfort zone! 💪\n\nWhat's one thing you learned recently that changed your perspective? Share in the comments! 👇\n\n#PersonalGrowth #Learning #Motivation #SelfImprovement #Inspiration",
+    "tone": "INSPIRATIONAL",
+    "status": "DRAFT",
+    "videoTitle": "Personal Development in the Digital Age",
+    "scheduledFor": null,
+    "createdAt": "2024-01-14T18:20:00Z"
+  }
+]
